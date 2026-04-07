@@ -22,11 +22,11 @@ type Database struct {
 
 func NewDatabase(cfg *config.Config) *Database {
 	db := &Database{
-		DatabaseName: cfg.DatabaseName,
-		DatabaseUser: cfg.DatabaseUser,
-		//DatabasePassword: cfg.DatabasePassword,
-		DatabaseHost: cfg.DatabaseHost,
-		DatabasePort: cfg.DatabasePort,
+		DatabaseName:     cfg.DatabaseName,
+		DatabaseUser:     cfg.DatabaseUser,
+		DatabasePassword: cfg.DatabasePassword,
+		DatabaseHost:     cfg.DatabaseHost,
+		DatabasePort:     cfg.DatabasePort,
 	}
 	db.Connect()
 	return db

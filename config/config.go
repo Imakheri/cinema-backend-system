@@ -8,11 +8,12 @@ import (
 )
 
 type Config struct {
-	DatabaseName string
-	DatabaseUser string
-	//DataBasePassword string
-	DatabaseHost string
-	DatabasePort string
+	DatabaseName     string
+	DatabaseUser     string
+	DatabasePassword string
+	DatabaseHost     string
+	DatabasePort     string
+
 	//SecretJWT        string
 	//ApiKey           string
 }
@@ -24,11 +25,11 @@ func Load() *Config {
 	}
 
 	return &Config{
-		DatabaseName: getEnv("DB_NAME"),
-		DatabaseUser: getEnv("DB_USER"),
-		//DataBasePassword: getEnv("DB_PASSWORD"),
-		DatabaseHost: getEnv("DB_HOST"),
-		DatabasePort: getEnv("DB_PORT"),
+		DatabaseName:     getEnv("DB_NAME"),
+		DatabaseUser:     getEnv("DB_USER"),
+		DatabasePassword: getEnv("DB_PASSWORD"),
+		DatabaseHost:     getEnv("DB_HOST"),
+		DatabasePort:     getEnv("DB_PORT"),
 		//SecretJWT:        getEnv("SECRET_JWT"),
 		//ApiKey:           getEnv("API_KEY"),
 	}
