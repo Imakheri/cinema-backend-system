@@ -1,0 +1,14 @@
+services:
+  cinema_manager_db:
+    image: postgres:15-alpine
+    container_name: cinema_maganer_db_container
+    environment:
+      POSTGRES_HOST_AUTH_METHOD: trust
+      POSTGRES_DB: cinema_manager_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
